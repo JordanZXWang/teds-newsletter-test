@@ -950,3 +950,6 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .e-body .meta .lbl{color:var(--ink);font-weight:600}
 
 .milestones .timeline{margin-top:18px}.milestones .timeline p{margin:4px 0 0}.milestones .timeline p b{color:var(--navy)}
+
+.faq-cat{font-size:22px;margin:22px 0 -4px;color:var(--navy);padding-bottom:6px;border-bottom:2px solid var(--gold);max-width:860px}
+.faq-cat:first-child{margin-top:0}
