@@ -979,3 +979,4 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .card.subscribe>div{display:flex;flex-direction:column;align-items:flex-start}
 .card.subscribe>div .btn{margin-top:auto}
 .card.subscribe>img{align-self:center}
+html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw,58px)}
