@@ -955,3 +955,5 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .faq-cat:first-child{margin-top:0}
 
 .tile.raised{background:#fff7e0}.tile.raised strong{color:var(--gold-d)}
+
+.foot-sub a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;word-break:break-all}.foot-sub a:hover{color:#fff}
