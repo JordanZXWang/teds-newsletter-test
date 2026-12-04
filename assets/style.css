@@ -875,3 +875,10 @@ section[id],div[id],h2[id],h3[id]{scroll-margin-top:84px}
 .memo-opt .opt-tag{display:inline-block;background:var(--navy);color:#fff;font:700 13px var(--sans);letter-spacing:.08em;padding:3px 12px;border-radius:99px}
 .memo-opt>p{margin:10px 0 4px}
 @media print{.thanks,.memo-opt{break-inside:avoid}}
+
+/* QR codes are direct links */
+a.qr-a{display:inline-block;line-height:0;border-radius:10px;transition:transform .15s,box-shadow .15s}
+.qrs a.qr-a{display:block;width:fit-content;margin:0 auto}
+a.qr-a:hover,a.qr-a:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,30,80,.25)}
+.qrs a.qr-a img{margin-bottom:0}
+.qrs figure a.qr-a+*,.qrs figure a.qr-a{margin-bottom:8px}

@@ -85,7 +85,7 @@
   });
 
   // ---- image lightbox with pinch / drag / double-tap zoom
-  var imgs=[].slice.call(document.querySelectorAll('.shots img,.photo img,.signup img,.qr-side img,.scroll-frame img,.qrs img'));
+  var imgs=[].slice.call(document.querySelectorAll('.shots img,.photo img,.signup img,.qr-side img,.scroll-frame img,.qrs img')).filter(function(i){return !i.closest('a.qr-a')});
   if(imgs.length){
     imgs.forEach(function(i){var f=i.closest('figure,.qr-side,.signup');if(f)f.classList.add('zoomable');i.classList.add('zoom-img');i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label','点击放大：'+(i.alt||'图片'))});
     var lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','图片放大');
