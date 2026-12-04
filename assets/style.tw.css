@@ -971,3 +971,11 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 
 .foot-last{margin-top:22px}
 .foot-top{margin:14px 0 0;font-size:12px;line-height:1.4;text-align:right;opacity:.8}
+/* home hero: no picture, everything centred */
+.hero.slim#home .wrap{grid-template-columns:1fr;justify-items:center;text-align:center}
+.hero.slim#home .slogan,.hero.slim#home .cta,.hero.slim#home .hero-links{justify-content:center}
+/* subscribe / community cards: buttons on one line */
+.grid.g2>.card.subscribe{align-items:stretch}
+.card.subscribe>div{display:flex;flex-direction:column;align-items:flex-start}
+.card.subscribe>div .btn{margin-top:auto}
+.card.subscribe>img{align-self:center}
