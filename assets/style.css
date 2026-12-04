@@ -860,3 +860,18 @@ section[id],div[id],h2[id],h3[id]{scroll-margin-top:84px}
 .memo-note .award-copy li{margin:10px 0}
 /* giving cards: stacked top to bottom, one card per topic */
 .give{grid-template-columns:1fr;max-width:860px}
+/* events grouped by year */
+.ev-year{display:flex;align-items:center;gap:14px;font:700 24px var(--serif);color:var(--navy);margin:38px 0 16px;padding:0;list-style:none}
+.ev-year::after{content:"";flex:1;border-top:2px solid var(--line)}
+.ev-year:first-child{margin-top:6px}
+.preach .ev-year{grid-column:1/-1;border:0;padding:18px 0 4px}
+@media print{.ev-year{break-after:avoid}}
+/* thank-you paragraph: set apart as its own highlighted block */
+.thanks{max-width:48em;margin:44px 0 0;padding:26px 32px;border-left:5px solid var(--gold);background:rgba(255,255,255,.08);border-radius:0 18px 18px 0;font:600 clamp(18px,2vw,21px)/2 var(--serif);color:#fff}
+.thanks .lead-in{display:block;font-size:1.25em;color:var(--gold);margin-bottom:8px}
+/* the two memo options: two separate boxes */
+.memo-opt{border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:14px;padding:16px 20px;margin:14px 0;background:#fcfaf5}
+.memo-opt>b{display:inline;font-size:17px;color:var(--navy);margin-left:8px}
+.memo-opt .opt-tag{display:inline-block;background:var(--navy);color:#fff;font:700 13px var(--sans);letter-spacing:.08em;padding:3px 12px;border-radius:99px}
+.memo-opt>p{margin:10px 0 4px}
+@media print{.thanks,.memo-opt{break-inside:avoid}}
