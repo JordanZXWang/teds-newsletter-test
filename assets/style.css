@@ -867,8 +867,8 @@ section[id],div[id],h2[id],h3[id]{scroll-margin-top:84px}
 .preach .ev-year{grid-column:1/-1;border:0;padding:18px 0 4px}
 @media print{.ev-year{break-after:avoid}}
 /* thank-you paragraph: set apart as its own highlighted block */
-.thanks{max-width:48em;margin:44px 0 0;padding:26px 32px;border-left:5px solid var(--gold);background:rgba(255,255,255,.08);border-radius:0 18px 18px 0;font:600 clamp(18px,2vw,21px)/2 var(--serif);color:#fff}
-.thanks .lead-in{display:block;font-size:1.25em;color:var(--gold);margin-bottom:8px}
+p.thanks{max-width:48em;margin:44px 0 0;padding:26px 32px;border-left:5px solid var(--gold);background:rgba(255,255,255,.08);border-radius:0 18px 18px 0;font:600 clamp(18px,2vw,21px)/2 var(--serif);color:#fff}
+p.thanks .lead-in{display:block;font-size:1.25em;color:var(--gold);margin-bottom:8px}
 /* the two memo options: two separate boxes */
 .memo-opt{border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:14px;padding:16px 20px;margin:14px 0;background:#fcfaf5}
 .memo-opt>b{display:inline;font-size:17px;color:var(--navy);margin-left:8px}
@@ -932,3 +932,19 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .hero:not(.slim) .issue-block::before{display:none}
 
 .inline-qr .inline-link{display:inline-block;margin-top:4px;font-weight:700;font-size:.92em;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+
+.table-wrap th em{white-space:nowrap}
+.table-wrap thead th{white-space:nowrap}
+
+.give .chq-l{margin:18px 0 4px;font:700 15px var(--sans);color:var(--navy)}
+.give dd>.chq-l:first-child{margin-top:8px}
+.give .chq-addr{margin:2px 0 0}
+
+.give .give-note{margin:10px 0 0;font-size:15px;color:var(--muted)}
+
+@media(min-width:1100px){.how-step p.one-line,.how-step figcaption.one-line{white-space:nowrap}}
+
+.e-body .when{flex-direction:column;gap:2px;font-weight:500;margin:0 0 10px}
+.e-body .when span{color:var(--ink-2,var(--muted))}
+
+.e-body .meta .lbl{color:var(--ink);font-weight:600}
