@@ -970,3 +970,4 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .org-3.on{background:var(--gold);border-color:var(--gold-d);color:#1b1405}
 
 .foot-last{margin-top:22px}
+.foot-top{margin:14px 0 0;font-size:12px;line-height:1.4;text-align:right;opacity:.8}
