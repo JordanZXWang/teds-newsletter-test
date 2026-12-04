@@ -968,3 +968,5 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .org-3:last-child::after{content:"";position:absolute;top:-20px;left:-9px;right:50%;height:2px;background:var(--gold-d)}
 .org-3{position:relative;font-size:16px}
 .org-3.on{background:var(--gold);border-color:var(--gold-d);color:#1b1405}
+
+.foot-last{margin-top:22px}
