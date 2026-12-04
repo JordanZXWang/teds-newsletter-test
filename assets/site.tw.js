@@ -48,7 +48,10 @@
 (function(){
   var key='teds-fs',root=document.documentElement,sizes=['標準','大','特大'];
   function get(){try{return parseInt(localStorage.getItem(key)||'0',10)||0}catch(e){return 0}}
-  function set(n){root.classList.remove('fs-1','fs-2');if(n)root.classList.add('fs-'+n);try{localStorage.setItem(key,n)}catch(e){}
+  function set(n){var a=null,t=0;
+    if(window.scrollY>50){var e=document.elementFromPoint(innerWidth/2,Math.min(170,innerHeight/3));a=e&&e.closest('p,li,h1,h2,h3,h4,figure,.card,tr,summary,.big-bar,.stat');if(a)t=a.getBoundingClientRect().top}
+    root.classList.remove('fs-1','fs-2');if(n)root.classList.add('fs-'+n);try{localStorage.setItem(key,n)}catch(e){}
+    if(a){var d=a.getBoundingClientRect().top-t;if(d)window.scrollBy({top:d,left:0,behavior:'instant'})}  /* keep the reader on the same paragraph when the text reflows */
     document.querySelectorAll('.fs-ctl button').forEach(function(b,i){b.setAttribute('aria-pressed',i===n)})}
   var d=document.createElement('div');d.className='fs-ctl';d.setAttribute('role','group');d.setAttribute('aria-label','調整字號');
   d.innerHTML='<span>字號</span>'+sizes.map(function(s,i){return '<button type="button" aria-label="字號：'+s+'" aria-pressed="false">A</button>'}).join('');
@@ -160,3 +163,10 @@
 
 // remember the chosen language (簡 / 繁 / EN); the Chinese home page then opens that edition next time
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a){try{localStorage.setItem('teds-lang',a.getAttribute('data-lang'))}catch(_){}}});
+
+/* Jumping to #section from another page: lazy images above the target change the page height while loading, so re-align once they have settled */
+(function(){
+  var h=location.hash;if(!h||h.length<2)return;
+  function go(){var el;try{el=document.getElementById(decodeURIComponent(h.slice(1)))}catch(e){}if(el)el.scrollIntoView({block:'start',behavior:'instant'})}
+  window.addEventListener('load',function(){go();setTimeout(go,500);setTimeout(go,1500)});
+})();
