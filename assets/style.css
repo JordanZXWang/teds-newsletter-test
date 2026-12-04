@@ -948,3 +948,5 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .e-body .when span{color:var(--ink-2,var(--muted))}
 
 .e-body .meta .lbl{color:var(--ink);font-weight:600}
+
+.milestones .timeline{margin-top:18px}.milestones .timeline p{margin:4px 0 0}.milestones .timeline p b{color:var(--navy)}
