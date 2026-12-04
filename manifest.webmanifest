@@ -1,7 +1,7 @@
 {
- "name": "三一神学院中文部通讯（西三一大学）",
+ "name": "三一神学院中文部（西三一大学）",
  "short_name": "三一中文部",
- "description": "西三一大学三一神学院中文部官方通讯",
+ "description": "西三一大学三一神学院中文部：课程、招生、通知与每期通讯",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

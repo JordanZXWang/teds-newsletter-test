@@ -1,7 +1,7 @@
-# 三一神学院中文部通讯（TEDS Mandarin Theology Program）
+# 三一神学院中文部（TEDS Mandarin Theology Program）
 
-> 西三一大学（Trinity Western University）三一神学院中文部的官方通讯网站。提供普通话与粤语神学课程信息、招生、奖助学金、活动与每期通讯全文。语言：简体中文、繁體中文、English（三种语言版本内容相同）。
-> Official newsletter site of the TEDS Mandarin Theology Program, Trinity Evangelical Divinity School, Trinity Western University (British Columbia, Canada). Available in Simplified Chinese, Traditional Chinese, and English.
+> 西三一大学（Trinity Western University）三一神学院中文部自办的网站（非学校官方网站，学校官方信息以 twu.ca 为准）。提供普通话与粤语神学课程信息、招生、奖助学金、活动与每期通讯全文。语言：简体中文、繁體中文、English（三种语言版本内容相同）。
+> Website of the TEDS Mandarin Theology Program, Trinity Evangelical Divinity School, Trinity Western University (British Columbia, Canada). Available in Simplified Chinese, Traditional Chinese, and English.
 
 ## 关键页面 · Key pages
 - [最新一期：2026年秋冬合期（举全村之力）](https://tedsmandarin.github.io/2026-12/): 中文部正式成为三一神学院的一部分，迎来 2026 届毕业与 16 位新生，并开始筹备 2027 年春季学期。
