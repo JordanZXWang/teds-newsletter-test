@@ -899,3 +899,4 @@ html[lang="en"] .hero.slim#home .slogan{font-size:clamp(17px,1.9vw,22px);letter-
 .hero.slim#home .hero-card{width:min(560px,100%);grid-template-columns:150px 1fr;text-align:left;justify-self:center}
 .hero.slim#home .slogan span+span::before{display:none}
 .hero.slim#home .slogan span+span{margin-left:1.5em}
+.hero.slim#home .wrap{padding-top:64px}
