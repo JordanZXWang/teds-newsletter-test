@@ -953,3 +953,5 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 
 .faq-cat{font-size:22px;margin:22px 0 -4px;color:var(--navy);padding-bottom:6px;border-bottom:2px solid var(--gold);max-width:860px}
 .faq-cat:first-child{margin-top:0}
+
+.tile.raised{background:#fff7e0}.tile.raised strong{color:var(--gold-d)}
