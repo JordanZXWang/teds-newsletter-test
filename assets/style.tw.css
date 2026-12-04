@@ -918,3 +918,8 @@ html[lang="en"] .hero.slim#home .slogan{font-size:clamp(17px,1.9vw,22px);letter-
 /* keep page content on the same column as the header, whatever the text-size zoom */
 :root{--z:1.1}html.fs-1{--z:1.26}html.fs-2{--z:1.42}
 main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var(--z)))}
+
+/* hero artwork: the photo carries its own wooden frame */
+.ha-frame{padding:0;background:none;border-radius:4px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.14)}
+.ha-frame img{border:0;width:clamp(210px,21vw,290px);height:auto;border-radius:4px}
+@media (max-width:860px){.ha-frame img{width:min(260px,64vw)}}
