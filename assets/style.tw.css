@@ -1128,3 +1128,4 @@ html.dark .event .date{filter:none}
 .navy-band a:not(.btn),.navy-band a:not(.btn):visited{color:var(--gold-l,#f1dfae);text-decoration-color:rgba(241,223,174,.6)}
 .navy-band a:not(.btn):hover{color:#fff}
 .navy-band :is(.card,.tile,.stat,.callout,.en-item,.listcard,.en-callout) a:not(.btn),.navy-band :is(.card,.tile,.stat,.callout,.en-item,.listcard,.en-callout) a:not(.btn):visited{color:var(--navy-2);text-decoration-color:currentColor}
+.sign .sign-date{display:block;margin-top:4px;color:var(--muted)}
