@@ -1021,3 +1021,9 @@ html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw
   .mstl .dot,.mstl li:nth-child(even) .dot{left:3px;right:auto}
   .m-card::after,.mstl li:nth-child(even) .m-card::after{left:-9px;right:auto;transform:rotate(-135deg)}
 }
+/* FAQ: clear two-level hierarchy. Category = banner, question = card title */
+.faq h3{font:700 19px/1.5 var(--sans);color:var(--navy);margin:0 0 8px}
+.faq-cat{display:flex;align-items:center;gap:14px;font:700 clamp(26px,3.4vw,34px)/1.2 var(--serif);letter-spacing:.04em;color:var(--navy);margin:54px 0 6px;padding:14px 20px;background:linear-gradient(90deg,rgba(201,153,58,.2),rgba(201,153,58,0) 85%);border:0;border-left:7px solid var(--gold);border-radius:4px 14px 14px 4px;max-width:860px}
+.faq-cat::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(201,153,58,.55),transparent)}
+.faq-cat:first-child{margin-top:0}
+.card.faq{border-left:3px solid var(--line)}
