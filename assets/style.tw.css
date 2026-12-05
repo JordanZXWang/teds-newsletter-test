@@ -993,3 +993,7 @@ html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw
 .qr-col+.qr-col{border-left:1px solid rgba(255,255,255,.28)}
 .qr-col .qr-links{justify-content:center}
 @media (max-width:420px){.qr-col{padding:0 10px}}
+/* "this issue" bar: larger type */
+.issue-bar .wrap{height:54px}
+.issue-bar .ib-t{font-size:15px}
+.issue-bar ul a{padding:8px 14px;font-size:18px}
