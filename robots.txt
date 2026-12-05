@@ -43,4 +43,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://tedsmandarin.github.io/sitemap.xml
+Sitemap: https://jordanzxwang.github.io/teds-newsletter-test/sitemap.xml
