@@ -1048,3 +1048,5 @@ html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw
 .hero.slim .slogan span+span{margin-left:.15em!important}
 .hero.slim .slogan span+span::before{display:none!important}
 .hero.slim#home .slogan span+span{margin-left:.15em!important}
+.nav ul a{font-size:18px;padding:8px 7px}
+.nav .wrap{gap:14px}
