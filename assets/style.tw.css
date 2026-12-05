@@ -1194,3 +1194,6 @@ footer .foot-brand .foot-logo{display:block;width:min(380px,86%);height:auto;mar
   html[lang="en"] .hero.slim#home h1 .h1-teds{font-size:1.1em;letter-spacing:.22em;padding-left:.22em}
   html[lang="en"] .hero.slim#home h1 .h1-mtp{font-size:min(.6em,6.8vw);margin-top:.35em}
 }
+@media(max-width:860px){
+  html[lang="en"] .hero.slim#home h1 .h1-teds{letter-spacing:0;padding-left:0;font-size:1.15em}
+}
