@@ -1197,3 +1197,18 @@ footer .foot-brand .foot-logo{display:block;width:min(380px,86%);height:auto;mar
 @media(max-width:860px){
   html[lang="en"] .hero.slim#home h1 .h1-teds{letter-spacing:0;padding-left:0;font-size:1.15em}
 }
+/* downloads page: never wider than the phone */
+.card.dl{min-width:0}
+.card.dl h3{overflow-wrap:anywhere}
+.card.dl .btn{white-space:normal;max-width:100%;text-align:center;line-height:1.35}
+@media(max-width:640px){main .grid:has(> .card.dl){grid-template-columns:minmax(0,1fr)!important}}
+/* legibility floor: nothing under 13px on screen */
+footer .top-link,footer a[href="#top"],footer .totop{font-size:14px}
+.tab-hint{font-size:13px}
+.event .date span,.date .yr,.feature .date .yr{font-size:12.5px}
+html[lang="en"] .hero:not(.slim) h1 small{font-size:max(.28em,13px)}
+.date i,.ev-year{font-size:12.5px}
+footer a[href="#top"]{display:inline-block;padding:6px 0}
+.nw{white-space:nowrap}
+h1,h2,h3,h4{text-wrap:balance}
+.card p,.notice p{text-wrap:pretty}
