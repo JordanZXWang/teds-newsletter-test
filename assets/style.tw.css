@@ -1095,3 +1095,26 @@ html.dark .event .date{filter:none}
   #navpanel{padding-bottom:110px}
   html.menu-open .fs-ctl,html.menu-open .toc-fab,html.menu-open .top,html.menu-open .read-bar{display:none!important}
 }
+/* TEDS Enters the Church: one connected table */
+.mtab{margin-top:18px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.mt-top{display:grid;grid-template-columns:1fr 1fr}
+.mt-c{display:flex;flex-direction:column}
+.mt-c+.mt-c{border-left:1px solid var(--line)}
+.mt-c b{display:block;background:var(--navy);color:#fff;font-size:17px;padding:11px 16px}
+.mt-c+.mt-c b{border-left:1px solid rgba(255,255,255,.25)}
+.mt-c span{padding:12px 16px;line-height:1.6;flex:1}
+.mt-sub{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.mt-sub>div+div{border-left:1px solid var(--line)}
+.mt-sub b{display:block;background:var(--paper-2,#f3ede0);color:var(--navy);font-size:14.5px;padding:9px 14px}
+.mt-sub span{display:block;padding:10px 14px;font-weight:700;color:var(--navy);line-height:1.5}
+@media (max-width:640px){
+  .callout{padding:18px 16px;border-left-width:5px}
+  .mt-top{grid-template-columns:1fr}
+  .mt-c+.mt-c{border-left:0;border-top:1px solid var(--line)}
+  .mt-c+.mt-c b{border-left:0}
+  .mt-sub{grid-template-columns:1fr}
+  .mt-sub>div{display:grid;grid-template-columns:42% 1fr}
+  .mt-sub>div+div{border-left:0;border-top:1px solid var(--line)}
+  .mt-sub b,.mt-sub span{padding:10px 12px;font-size:15px}
+  .mt-sub b{border-right:1px solid var(--line)}
+}
