@@ -1044,3 +1044,7 @@ html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw
 .nav .wrap{gap:16px}
 .nav ul a{font-size:16.5px;padding:8px 8px}
 .nav .btn{padding:9px 14px}
+/* slogan joined by commas */
+.hero.slim .slogan span+span{margin-left:.15em!important}
+.hero.slim .slogan span+span::before{display:none!important}
+.hero.slim#home .slogan span+span{margin-left:.15em!important}
