@@ -19,6 +19,13 @@
   document.querySelectorAll('[role=tablist]').forEach(function(tl){
     var tabs=[].slice.call(tl.querySelectorAll('[role=tab]'));
     function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+    // hint above the tabs + a "next category" link under every panel but the last
+    var hint=document.createElement('p');hint.className='tab-hint';hint.textContent='共 {n} 類，點選切換'.replace('{n}',tabs.length);tl.parentNode.insertBefore(hint,tl);
+    tabs.forEach(function(t,i){
+      var nx=tabs[i+1],pn=document.getElementById(t.getAttribute('aria-controls'));
+      if(nx&&pn){var b=document.createElement('button');b.type='button';b.className='tab-next';b.textContent='下一類：{t} →'.replace('{t}',nx.textContent.trim());
+        b.addEventListener('click',function(){show(nx);nx.focus({preventScroll:true});tl.scrollIntoView({block:'center',behavior:'smooth'})});pn.appendChild(b)}
+    });
     tabs.forEach(function(t,i){
       t.addEventListener('click',function(){show(t)});
       t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;n=(n+tabs.length)%tabs.length;tabs[n].focus();show(tabs[n]);e.preventDefault()});
