@@ -1118,3 +1118,4 @@ html.dark .event .date{filter:none}
   .mt-sub b,.mt-sub span{padding:10px 12px;font-size:15px}
   .mt-sub b{border-right:1px solid var(--line)}
 }
+.times div,html[lang="en"] .times div{grid-template-columns:max-content 1fr;column-gap:18px}
