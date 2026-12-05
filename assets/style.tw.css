@@ -986,3 +986,10 @@ html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw
 .soon .d b{display:block;font:700 17px/1.25 var(--serif);white-space:nowrap}
 .event{scroll-margin-top:110px}
 #admissions{scroll-margin-top:60px}
+/* registration vs brochure: two clearly separate columns so the codes are not mixed up */
+.qr-pair{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:6px}
+.qr-col{display:flex;flex-direction:column;align-items:center;padding:0 clamp(14px,3vw,34px)}
+.qr-col:first-child{padding-left:0}.qr-col:last-child{padding-right:0}
+.qr-col+.qr-col{border-left:1px solid rgba(255,255,255,.28)}
+.qr-col .qr-links{justify-content:center}
+@media (max-width:420px){.qr-col{padding:0 10px}}
