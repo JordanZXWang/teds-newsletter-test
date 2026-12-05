@@ -1119,3 +1119,12 @@ html.dark .event .date{filter:none}
   .mt-sub b{border-right:1px solid var(--line)}
 }
 .times div,html[lang="en"] .times div{grid-template-columns:max-content 1fr;column-gap:18px}
+@media (max-width:640px){
+  html[lang="en"] .event .date .wd{order:-1;margin:0 6px 0 0}
+  html[lang="en"] .event .date .wd::after{content:","}
+  html[lang="en"] .event .date{gap:6px}
+}
+/* links on navy bands must stay readable */
+.navy-band a:not(.btn),.navy-band a:not(.btn):visited{color:var(--gold-l,#f1dfae);text-decoration-color:rgba(241,223,174,.6)}
+.navy-band a:not(.btn):hover{color:#fff}
+.navy-band :is(.card,.tile,.stat,.callout,.en-item,.listcard,.en-callout) a:not(.btn),.navy-band :is(.card,.tile,.stat,.callout,.en-item,.listcard,.en-callout) a:not(.btn):visited{color:var(--navy-2);text-decoration-color:currentColor}
