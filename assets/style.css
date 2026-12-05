@@ -1081,3 +1081,11 @@ html[lang="en"] .memo-note>ul.bullets>li+li::before{content:"or"}
   .lang-sw a{font-size:15px;padding:6px 8px}
 }
 @media (max-width:640px){.hero + .block,.hero + section.block,.hero.slim + .block{padding-top:44px}.hero + .block .sec-head,.hero + section .sec-head{margin-top:0}}
+@media (max-width:640px){
+  .event .date{background:none;box-shadow:none;border:0;color:var(--navy);padding:0;justify-content:flex-start;align-items:baseline;gap:6px;filter:none}
+  .event .date .mo,.event .date b{display:inline;font:700 24px/1.2 var(--serif);color:var(--navy)}
+  .event .date .wd{display:inline;font:600 17px var(--sans);color:var(--gold-d);opacity:1;margin-left:6px}
+  html[lang^="zh"] .event .date{gap:0}
+  html[lang^="zh"] .event .date b::after{content:"日"}
+}
+html.dark .event .date{filter:none}
