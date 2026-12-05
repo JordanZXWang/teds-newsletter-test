@@ -129,12 +129,16 @@
   addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
 
   // ---- phone: floating "This issue" button + bottom sheet
-  var src=document.querySelector('.grp-issue ul.issue-links');
+  var src=document.querySelector('.grp-issue ul.issue-links'),tocLabel='This issue';
+  if(!src){ // FAQ page: use its category headings
+    var cats=[].slice.call(document.querySelectorAll('h2.faq-cat[id]'));
+    if(cats.length>2){src=document.createElement('ul');src.innerHTML=cats.map(function(h){return '<li><a href="#'+h.id+'">'+h.textContent.trim()+'</a></li>'}).join('');tocLabel='FAQ categories'}
+  }
   if(src){
-    var fab=document.createElement('button');fab.type='button';fab.className='toc-fab';fab.innerHTML='<span aria-hidden="true">☰</span> This issue';fab.setAttribute('aria-haspopup','dialog');
-    var sh=document.createElement('div');sh.className='toc-sheet';sh.hidden=true;sh.setAttribute('role','dialog');sh.setAttribute('aria-label','This issue');
+    var fab=document.createElement('button');fab.type='button';fab.className='toc-fab';fab.innerHTML='<span aria-hidden="true">☰</span> '+tocLabel;fab.setAttribute('aria-haspopup','dialog');
+    var sh=document.createElement('div');sh.className='toc-sheet';sh.hidden=true;sh.setAttribute('role','dialog');sh.setAttribute('aria-label',tocLabel);
     var head=document.querySelector('.grp-issue .grp-t');
-    sh.innerHTML='<div class="toc-box"><div class="toc-h"><b>'+(head?head.textContent:'This issue')+'</b><button type="button" class="toc-x" aria-label="Close">✕</button></div><ul></ul><p class="toc-pct"></p></div>';
+    sh.innerHTML='<div class="toc-box"><div class="toc-h"><b>'+(head&&tocLabel==='This issue'?head.textContent:tocLabel)+'</b><button type="button" class="toc-x" aria-label="Close">✕</button></div><ul></ul><p class="toc-pct"></p></div>';
     sh.querySelector('ul').innerHTML=src.innerHTML;
     document.body.appendChild(fab);document.body.appendChild(sh);
     var pct=sh.querySelector('.toc-pct');

@@ -1169,3 +1169,17 @@ html[lang="en"] .hero.slim#home .slogan{text-align:center;justify-content:center
   html:not([lang="en"]) .hero.slim#home h1 small{font-size:clamp(20px,1.9vw,28px);letter-spacing:.32em;margin-bottom:.7em;text-align:center}
   html[lang="en"] .hero.slim#home h1 small{font-size:clamp(16px,1.5vw,20px)}
 }
+h2.faq-cat[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
+/* 861-1180px: nav collapses into the menu, so keep a Give entry inside the panel */
+@media (min-width:861px) and (max-width:1180px){
+  #navpanel .give-m{display:block;text-align:center;margin:14px 20px 4px;font-size:17px;padding:11px 18px}
+}
+/* English home h1: TEDS on one line, "Mandarin Theology Program" on its own line on phones */
+@media(max-width:860px){
+  html[lang="en"] .hero.slim#home h1 .h1-mtp{display:block;font-size:min(.64em,7.2vw);white-space:nowrap;margin-top:.15em}
+}
+@media(min-width:861px){
+  html[lang="en"] .hero.slim#home h1 br{display:none}
+  html[lang="en"] .hero.slim#home h1 .h1-mtp{display:inline;font-size:1em}
+}
+footer .foot-brand .foot-logo{display:block;width:min(380px,86%);height:auto;margin:0 0 18px -2px}

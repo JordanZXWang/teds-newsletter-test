@@ -129,12 +129,16 @@
   addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
 
   // ---- phone: floating "本期目录" button + bottom sheet
-  var src=document.querySelector('.grp-issue ul.issue-links');
+  var src=document.querySelector('.grp-issue ul.issue-links'),tocLabel='本期目录';
+  if(!src){ // FAQ page: use its category headings
+    var cats=[].slice.call(document.querySelectorAll('h2.faq-cat[id]'));
+    if(cats.length>2){src=document.createElement('ul');src.innerHTML=cats.map(function(h){return '<li><a href="#'+h.id+'">'+h.textContent.trim()+'</a></li>'}).join('');tocLabel='问答分类'}
+  }
   if(src){
-    var fab=document.createElement('button');fab.type='button';fab.className='toc-fab';fab.innerHTML='<span aria-hidden="true">☰</span> 本期目录';fab.setAttribute('aria-haspopup','dialog');
-    var sh=document.createElement('div');sh.className='toc-sheet';sh.hidden=true;sh.setAttribute('role','dialog');sh.setAttribute('aria-label','本期目录');
+    var fab=document.createElement('button');fab.type='button';fab.className='toc-fab';fab.innerHTML='<span aria-hidden="true">☰</span> '+tocLabel;fab.setAttribute('aria-haspopup','dialog');
+    var sh=document.createElement('div');sh.className='toc-sheet';sh.hidden=true;sh.setAttribute('role','dialog');sh.setAttribute('aria-label',tocLabel);
     var head=document.querySelector('.grp-issue .grp-t');
-    sh.innerHTML='<div class="toc-box"><div class="toc-h"><b>'+(head?head.textContent:'本期目录')+'</b><button type="button" class="toc-x" aria-label="关闭">✕</button></div><ul></ul><p class="toc-pct"></p></div>';
+    sh.innerHTML='<div class="toc-box"><div class="toc-h"><b>'+(head&&tocLabel==='本期目录'?head.textContent:tocLabel)+'</b><button type="button" class="toc-x" aria-label="关闭">✕</button></div><ul></ul><p class="toc-pct"></p></div>';
     sh.querySelector('ul').innerHTML=src.innerHTML;
     document.body.appendChild(fab);document.body.appendChild(sh);
     var pct=sh.querySelector('.toc-pct');
