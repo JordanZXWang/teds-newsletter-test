@@ -170,3 +170,20 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   function go(){var el;try{el=document.getElementById(decodeURIComponent(h.slice(1)))}catch(e){}if(el)el.scrollIntoView({block:'start',behavior:'instant'})}
   window.addEventListener('load',function(){go();setTimeout(go,500);setTimeout(go,1500)});
 })();
+
+/* Same-page #links: lazy images above the target shift the layout while the smooth scroll is running, so the first click could land short. Load the images, jump, and re-align as they settle. */
+(function(){
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1);if(!id)return;
+    var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+    e.preventDefault();
+    [].forEach.call(document.querySelectorAll('img[loading="lazy"]'),function(i){i.loading='eager'});
+    function go(){el.scrollIntoView({block:'start',behavior:'instant'})}
+    go();
+    try{history.pushState(null,'','#'+id)}catch(_){}
+    var n=0,t=setInterval(function(){go();if(++n>8)clearInterval(t)},250);
+    window.addEventListener('wheel',function(){clearInterval(t)},{once:true,passive:true});
+    window.addEventListener('touchstart',function(){clearInterval(t)},{once:true,passive:true});
+  });
+})();
