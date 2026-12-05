@@ -1134,3 +1134,4 @@ html[lang="en"] .times div{grid-template-columns:6em 1fr}
 @media (max-width:900px){.table-wrap th em{white-space:normal;overflow-wrap:anywhere}.table-wrap th{min-width:0}}
 .navy-band :is(.how-step,.type,.progress,.session,.table-wrap) a:not(.btn),.navy-band :is(.how-step,.type,.progress,.session,.table-wrap) a:not(.btn):visited{color:var(--navy-2);text-decoration-color:currentColor}
 @media (max-width:640px){.e-head{flex-direction:column;align-items:flex-start;gap:8px}.e-head .tag{align-self:flex-start}}
+html.at-foot .toc-fab,html.at-foot .top{opacity:0!important;pointer-events:none!important}

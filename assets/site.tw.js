@@ -25,6 +25,9 @@
     });
   });
 
+  // the footer has its own back-to-top link: keep the floating buttons off it
+  var ft=document.querySelector('footer');
+  if(ft&&'IntersectionObserver' in window)new IntersectionObserver(function(es){document.documentElement.classList.toggle('at-foot',es[0].isIntersecting)},{threshold:0}).observe(ft);
   // back-to-top
   var top=document.querySelector('.top');
   if(top)addEventListener('scroll',function(){top.classList.toggle('show',scrollY>900)},{passive:true});
