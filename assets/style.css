@@ -1070,3 +1070,5 @@ html[lang="en"] .memo-note>ul.bullets>li+li::before{content:"or"}
 .gc h4{font:700 19px/1.4 var(--sans);color:var(--navy);margin:0 0 8px}
 .gc p{margin:6px 0 0}
 .gc .memo-note{margin:14px 0 4px}
+.feature h3 a.feat-link{color:inherit;text-decoration:none}
+.feature h3 a.feat-link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
