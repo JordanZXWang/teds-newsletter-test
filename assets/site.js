@@ -1,7 +1,7 @@
 (function(){
   var btn=document.querySelector('.menu-btn'),panel=document.getElementById('navpanel');
-  btn.addEventListener('click',function(){var o=panel.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
-  panel.addEventListener('click',function(e){if(e.target.tagName==='A'){panel.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+  btn.addEventListener('click',function(){var o=panel.classList.toggle('open');btn.setAttribute('aria-expanded',o);document.documentElement.classList.toggle('menu-open',o)});
+  panel.addEventListener('click',function(e){if(e.target.closest('a')){panel.classList.remove('open');btn.setAttribute('aria-expanded','false');document.documentElement.classList.remove('menu-open')}});
 
   // scroll-spy over this issue's contents (top bar and mobile menu share the same section ids)
   var links={};document.querySelectorAll('.issue-links a').forEach(function(a){var id=a.getAttribute('href').slice(1);(links[id]=links[id]||[]).push(a)});

@@ -1089,3 +1089,9 @@ html[lang="en"] .memo-note>ul.bullets>li+li::before{content:"or"}
   html[lang^="zh"] .event .date b::after{content:"日"}
 }
 html.dark .event .date{filter:none}
+.give-m{display:none}
+@media (max-width:1180px){
+  #navpanel .give-m{display:block;text-align:center;margin:16px 8px 0;font-size:19px;padding:13px 18px}
+  #navpanel{padding-bottom:110px}
+  html.menu-open .fs-ctl,html.menu-open .toc-fab,html.menu-open .top,html.menu-open .read-bar{display:none!important}
+}
