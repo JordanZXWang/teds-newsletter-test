@@ -1062,3 +1062,11 @@ html[lang="en"] .memo-note>ul.bullets>li+li::before{content:"or"}
 .memo-note .award-copy b{color:var(--gold-d);font-size:14px;letter-spacing:.04em;margin-bottom:4px}
 .memo-note .copy-row{margin:2px 0 0}
 .memo-note>ul.bullets>li:last-child .copy-row{background:#fbf6e8;border:1px solid #eadfc2;border-radius:10px;padding:8px 14px;margin:10px 0 8px}
+/* giving FAQ: three small cards */
+.gcards{display:grid;gap:18px;margin-top:6px}
+.gc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:14px;padding:16px 20px 14px;box-shadow:0 10px 26px -22px rgba(19,38,74,.5)}
+.gc:nth-child(2){border-top-color:var(--gold)}
+.gc:nth-child(3){border-top-color:#8aa0c6}
+.gc h4{font:700 19px/1.4 var(--sans);color:var(--navy);margin:0 0 8px}
+.gc p{margin:6px 0 0}
+.gc .memo-note{margin:14px 0 4px}
