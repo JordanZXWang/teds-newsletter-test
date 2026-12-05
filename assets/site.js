@@ -165,7 +165,11 @@
 })();
 
 // remember the chosen language (简 / 繁 / EN); the Chinese home page then opens that edition next time
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a){try{localStorage.setItem('teds-lang',a.getAttribute('data-lang'))}catch(_){}}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a){try{localStorage.setItem('teds-lang',a.getAttribute('data-lang'))}catch(_){}
+  // keep the reader's place: open the other edition at the same section (or event) instead of the top
+  if(a.hasAttribute('aria-current')||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;
+  var cur=null;[].forEach.call(document.querySelectorAll('main section[id], article.event[id]'),function(el){if(el.id!=='home'&&el.getBoundingClientRect().top<=160)cur=el});
+  if(cur&&scrollY>200){e.preventDefault();location.href=a.href.split('#')[0]+'#'+cur.id}}});
 
 /* Jumping to #section from another page: lazy images above the target change the page height while loading, so re-align once they have settled */
 (function(){

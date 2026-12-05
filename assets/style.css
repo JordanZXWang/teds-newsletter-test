@@ -1135,3 +1135,5 @@ html[lang="en"] .times div{grid-template-columns:6em 1fr}
 .navy-band :is(.how-step,.type,.progress,.session,.table-wrap) a:not(.btn),.navy-band :is(.how-step,.type,.progress,.session,.table-wrap) a:not(.btn):visited{color:var(--navy-2);text-decoration-color:currentColor}
 @media (max-width:640px){.e-head{flex-direction:column;align-items:flex-start;gap:8px}.e-head .tag{align-self:flex-start}}
 html.at-foot .toc-fab,html.at-foot .top{opacity:0!important;pointer-events:none!important}
+html[lang="en"] .hero h1 .h1-mtp{display:inline-block;white-space:nowrap;font-size:.62em;line-height:1.3}
+@media(max-width:640px){html[lang="en"] .hero h1 .h1-mtp{font-size:min(.62em,7.4vw)}}
