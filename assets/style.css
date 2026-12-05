@@ -1131,3 +1131,4 @@ html.dark .event .date{filter:none}
 .sign .sign-date{display:block;margin-top:4px;color:var(--muted)}
 .times div{grid-template-columns:3.6em 1fr;column-gap:14px}
 html[lang="en"] .times div{grid-template-columns:6em 1fr}
+@media (max-width:900px){.table-wrap th em{white-space:normal;overflow-wrap:anywhere}.table-wrap th{min-width:0}}
