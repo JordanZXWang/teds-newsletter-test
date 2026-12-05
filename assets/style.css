@@ -1162,3 +1162,10 @@ html[lang="en"] .hero.slim#home .slogan{text-align:center;justify-content:center
   html:not([lang="en"]) .hero.slim#home h1 br{display:none}
   html:not([lang="en"]) .hero.slim#home h1 small{font-size:clamp(17px,5.2vw,26px);letter-spacing:.3em;margin-bottom:.7em;text-align:center}
 }
+/* same hero treatment on desktop */
+@media(min-width:861px){
+  html:not([lang="en"]) .hero.slim#home h1{text-align:center;white-space:nowrap;font-size:clamp(40px,4.4vw,58px);line-height:1.2}
+  html:not([lang="en"]) .hero.slim#home h1 br{display:none}
+  html:not([lang="en"]) .hero.slim#home h1 small{font-size:clamp(20px,1.9vw,28px);letter-spacing:.32em;margin-bottom:.7em;text-align:center}
+  html[lang="en"] .hero.slim#home h1 small{font-size:clamp(16px,1.5vw,20px)}
+}
