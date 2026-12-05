@@ -1183,3 +1183,14 @@ h2.faq-cat[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
   html[lang="en"] .hero.slim#home h1 .h1-mtp{display:inline;font-size:1em}
 }
 footer .foot-brand .foot-logo{display:block;width:min(380px,86%);height:auto;margin:0 0 18px -2px}
+/* English home hero on phones: three lines on one scale (eyebrow / TEDS / programme name) */
+@media(max-width:860px){
+  html[lang="en"] .hero.slim#home h1 small{font-size:clamp(12px,3.3vw,16px);letter-spacing:.24em;margin-bottom:1em}
+  html[lang="en"] .hero.slim#home h1 .h1-teds{display:block;font-size:.82em;letter-spacing:.28em;padding-left:.28em;line-height:1.05}
+  html[lang="en"] .hero.slim#home h1 .h1-mtp{font-size:min(.56em,6.4vw);font-weight:600;letter-spacing:.02em;margin-top:.5em;opacity:.96}
+}
+@media(max-width:860px){
+  html[lang="en"] .hero.slim#home h1 br{display:none}
+  html[lang="en"] .hero.slim#home h1 .h1-teds{font-size:1.1em;letter-spacing:.22em;padding-left:.22em}
+  html[lang="en"] .hero.slim#home h1 .h1-mtp{font-size:min(.6em,6.8vw);margin-top:.35em}
+}
