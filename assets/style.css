@@ -980,3 +980,9 @@ main .wrap,footer .wrap{width:min(calc(1120px / var(--z)),calc(100% - 40px / var
 .card.subscribe>div .btn{margin-top:auto}
 .card.subscribe>img{align-self:center}
 html[lang="en"] .hero.slim#home h1{white-space:nowrap;font-size:clamp(19px,5.4vw,58px)}
+/* upcoming strip: year, then month and day */
+.soon .d{width:auto;min-width:76px;padding:6px 10px 7px}
+.soon .d i{display:block;font:500 11px var(--sans);font-style:normal;opacity:.8;letter-spacing:.04em}
+.soon .d b{display:block;font:700 17px/1.25 var(--serif);white-space:nowrap}
+.event{scroll-margin-top:110px}
+#admissions{scroll-margin-top:60px}
